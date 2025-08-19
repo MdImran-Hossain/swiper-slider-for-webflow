@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swiper Center Mode</title>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+
+  <style>
+    .swiper-container {
+      width: 80%;
+      padding: 50px 0;
+      margin: auto;
+      position: relative;
+    }
+
+    .swiper-slide {
+      width: 300px;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      gap: 50px;
+      font-size: 20px;
+      margin: 0px 20px;
+    }
+
+    .swiper-container {
+      width: 100%;
+    }
+
+    .swiper-slide-active img {
+      scale: 1.2;
+    }
+
+    .swiper-slide-active .test_content {
+      display: flex;
+      justify-content: center;
+    }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+      top: 20%;
+    }
+
+    .swiper-button-next,
+    .swiper-rtl .swiper-button-prev {
+      right: 25%;
+      color: #37361c;
+
+    }
+
+    .swiper-button-prev,
+    .swiper-rtl .swiper-button-next {
+      color: #37361c;
+      left: 34%;
+    }
+
+    .Charlie {
+      font-size: 40px;
+      font-weight: 700;
+      color: #37361c;
+      margin: 0;
+    }
+
+    .test_content {
+      width: 100vw;
+      display: none;
+      margin-top: 100px;
+    }
+
+    .test_content_block {
+      width: 60%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 44px;
+    }
+
+    .test_sumary {
+      font-size: 24px;
+      font-weight: 400;
+      color: #37361c;
+      text-align: center;
+      line-height: 140%;
+      margin: 0;
+    }
+
+    @media (max-width: 767px) {
+
+      .swiper-button-next,
+      .swiper-button-prev {
+        top: 13%;
+        transform: translateY(-50%);
+        font-size: 20px;
+      }
+
+      .swiper-slide {
+        width: 100% !important;
+        margin: 0 !important;
+      }
+
+      .test_content_block {
+        width: 100%;
+        padding: 10px;
+      }
+
+      .test_content {
+        margin-top: 0px;
+      }
+
+      .Charlie {
+        font-size: 30px;
+      }
+
+      .swiper-slide-next,
+      .swiper-slide-prev,
+      .swiper-slide,
+      .swiper-slide-active {
+        margin-right: 0px;
+      }
+
+      .swiper-slide-active img {
+        scale: 1;
+      }
+
+
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <div style="overflow: hidden;">
+    <div class="swiper-container">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide">
+          <div>
+            <img style="object-fit: cover; width: 100%;"
+              src="https://cdn.prod.website-files.com/689af05381875349ef736c55/68a4b7d5bcd482a64ff09878_3d-rendering-white-wood-living-room-near-bedroom-upstair.jpg"
+              alt="">
+          </div>
+          <div class="test_content">
+            <div class="test_content_block">
+              <h2 class="Charlie">Andy & Gemma</h2>
+              <div
+                style="display: flex; flex-direction: column; justify-content: center ; align-items: center; gap: 20px;">
+                <p class="test_sumary">Having dealt with many agents in the area over the years, I can confidently
+                  testify that Danielle is
+                  the best of the
+                  best and we would not use anyone else for any property matter.</p>
+                <p class="test_sumary">Danielle was able to secure us an incredibly quick sale of our home, with very
+                  little notice from us.
+                  She organised
+                  everything, gave us invaluable advice on how to present our home to attract buyers and made the
+                  process
+                  stress-free and easy.</p>
+                <p class="test_sumary">Danielle patiently answered all of our questions and helped us with any query we
+                  had, nothing felt
+                  like too much
+                  trouble. Danielle used her extensive experience and knowledge of the area to value our house
+                  accurately, in line with
+                  the market so we could secure a quick sale at a price we were extremely happy with.</p>
+                <p class="test_sumary">We valued Danielle's honesty, integrity, extensive knowledge and proactive
+                  approach throughout the process.</p>
+                <p class="test_sumary">We are so grateful to Danielle for all of her help and advice over the years and
+                  would highly recommend her!</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-slide">
+          <div>
+            <img style="object-fit: cover; width: 100%;"
+              src="https://cdn.prod.website-files.com/689af05381875349ef736c55/68a4b7d5be00f48907f1331a_living-room-modern-apartment-with-two-identical-sofas-opposite-each-other.webp"
+              alt="">
+          </div>
+          <div class="test_content">
+            <div class="test_content_block">
+              <h2 class="Charlie">Charlie & Taylor</h2>
+              <div
+                style="display: flex; flex-direction: column; justify-content: center ; align-items: center; gap: 20px;">
+                <p class="test_sumary">Danielle has been a great help to me and my partner from start to finish with
+                  selling our property. We have
+                  recently had a baby and decided we wanted to make the move. This was our first home so we were very
+                  new
+                  to the whole buying and selling houses side of things</p>
+                <p class="test_sumary">I know we would have found the whole process extremely overwhelming if it wasn’t
+                  for her support. Her
+                  dedication to ensuring all aspects of our sale were handled professionally and efficiently was
+                  amazing, of
+                  which we will always be truly grateful for. Danielle's knowledge of the local property market is
+                  second to none,
+                  she knew exactly what/who to look for and where and when. We cannot put into words how grateful we are
+                  for Danielle and for all her help.</p>
+                <p class="test_sumary">Your level of service has exceeded all of our expectations so thank you.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div>
+            <img style="object-fit: cover; width: 100%;"
+              src="https://cdn.prod.website-files.com/689af05381875349ef736c55/68a4b7d5b02468dcca3becd1_empty-living-room-interior-with-pc-background.webp"
+              alt="">
+          </div>
+          <div class="test_content">
+            <div class="test_content_block">
+              <h2 class="Charlie">Charlie & Taylor</h2>
+              <div
+                style="display: flex; flex-direction: column; justify-content: center ; align-items: center; gap: 20px;">
+                <p class="test_sumary">Having dealt with many agents in the area over the years, I can confidently
+                  testify that Danielle is
+                  the best of the
+                  best and we would not use anyone else for any property matter.</p>
+                <p class="test_sumary">Danielle was able to secure us an incredibly quick sale of our home, with very
+                  little notice from us.
+                  She organised
+                  everything, gave us invaluable advice on how to present our home to attract buyers and made the
+                  process
+                  stress-free and easy.</p>
+                <p class="test_sumary">Danielle patiently answered all of our questions and helped us with any query we
+                  had, nothing felt
+                  like too much
+                  trouble. Danielle used her extensive experience and knowledge of the area to value our house
+                  accurately, in line with
+                  the market so we could secure a quick sale at a price we were extremely happy with.</p>
+                <p class="test_sumary">We valued Danielle's honesty, integrity, extensive knowledge and proactive
+                  approach throughout the process.</p>
+                <p class="test_sumary">We are so grateful to Danielle for all of her help and advice over the years and
+                  would highly recommend her!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div>
+            <img style="object-fit: cover; width: 100%;"
+              src="https://cdn.prod.website-files.com/689af05381875349ef736c55/68a4b7d5bcd482a64ff09878_3d-rendering-white-wood-living-room-near-bedroom-upstair.jpg"
+              alt="">
+          </div>
+          <div class="test_content">
+            <div class="test_content_block">
+              <h2 class="Charlie">Charlie & Taylor</h2>
+              <div
+                style="display: flex; flex-direction: column; justify-content: center ; align-items: center; gap: 20px;">
+                <p class="test_sumary">Having dealt with many agents in the area over the years, I can confidently
+                  testify that Danielle is
+                  the best of the
+                  best and we would not use anyone else for any property matter.</p>
+                <p class="test_sumary">Danielle was able to secure us an incredibly quick sale of our home, with very
+                  little notice from us.
+                  She organised
+                  everything, gave us invaluable advice on how to present our home to attract buyers and made the
+                  process
+                  stress-free and easy.</p>
+                <p class="test_sumary">Danielle patiently answered all of our questions and helped us with any query we
+                  had, nothing felt
+                  like too much
+                  trouble. Danielle used her extensive experience and knowledge of the area to value our house
+                  accurately, in line with
+                  the market so we could secure a quick sale at a price we were extremely happy with.</p>
+                <p class="test_sumary">We valued Danielle's honesty, integrity, extensive knowledge and proactive
+                  approach throughout the process.</p>
+                <p class="test_sumary">We are so grateful to Danielle for all of her help and advice over the years and
+                  would highly recommend her!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div>
+            <img style="object-fit: cover; width: 100%;"
+              src="https://cdn.prod.website-files.com/689af05381875349ef736c55/68a4b7d5be00f48907f1331a_living-room-modern-apartment-with-two-identical-sofas-opposite-each-other.webp"
+              alt="">
+          </div>
+          <div class="test_content">
+            <div class="test_content_block">
+              <h2 class="Charlie">Charlie & Taylor</h2>
+              <div
+                style="display: flex; flex-direction: column; justify-content: center ; align-items: center; gap: 20px;">
+                <p class="test_sumary">Having dealt with many agents in the area over the years, I can confidently
+                  testify that Danielle is
+                  the best of the
+                  best and we would not use anyone else for any property matter.</p>
+                <p class="test_sumary">Danielle was able to secure us an incredibly quick sale of our home, with very
+                  little notice from us.
+                  She organised
+                  everything, gave us invaluable advice on how to present our home to attract buyers and made the
+                  process
+                  stress-free and easy.</p>
+                <p class="test_sumary">Danielle patiently answered all of our questions and helped us with any query we
+                  had, nothing felt
+                  like too much
+                  trouble. Danielle used her extensive experience and knowledge of the area to value our house
+                  accurately, in line with
+                  the market so we could secure a quick sale at a price we were extremely happy with.</p>
+                <p class="test_sumary">We valued Danielle's honesty, integrity, extensive knowledge and proactive
+                  approach throughout the process.</p>
+                <p class="test_sumary">We are so grateful to Danielle for all of her help and advice over the years and
+                  would highly recommend her!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div>
+            <img style="object-fit: cover; width: 100%;"
+              src="https://cdn.prod.website-files.com/689af05381875349ef736c55/68a4b7d5b02468dcca3becd1_empty-living-room-interior-with-pc-background.webp"
+              alt="">
+          </div>
+          <div class="test_content">
+            <div class="test_content_block">
+              <h2 class="Charlie">Charlie & Taylor</h2>
+              <div
+                style="display: flex; flex-direction: column; justify-content: center ; align-items: center; gap: 20px;">
+                <p class="test_sumary">Having dealt with many agents in the area over the years, I can confidently
+                  testify that Danielle is
+                  the best of the
+                  best and we would not use anyone else for any property matter.</p>
+                <p class="test_sumary">Danielle was able to secure us an incredibly quick sale of our home, with very
+                  little notice from us.
+                  She organised
+                  everything, gave us invaluable advice on how to present our home to attract buyers and made the
+                  process
+                  stress-free and easy.</p>
+                <p class="test_sumary">Danielle patiently answered all of our questions and helped us with any query we
+                  had, nothing felt
+                  like too much
+                  trouble. Danielle used her extensive experience and knowledge of the area to value our house
+                  accurately, in line with
+                  the market so we could secure a quick sale at a price we were extremely happy with.</p>
+                <p class="test_sumary">We valued Danielle's honesty, integrity, extensive knowledge and proactive
+                  approach throughout the process.</p>
+                <p class="test_sumary">We are so grateful to Danielle for all of her help and advice over the years and
+                  would highly recommend her!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Optional navigation buttons -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper('.swiper-container', {
+      slidesPerView: 3, // Set this to 1 for all screen sizes
+      centeredSlides: true,
+      spaceBetween: 100,
+      loop: true,
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      breakpoints: {
+        1024: {
+          slidesPerView: 3, // For screens 1024px and larger
+          spaceBetween: 100,
+        },
+        768: {
+          slidesPerView: 1, // For screens 768px and larger
+          spaceBetween: 0,
+          centeredSlides: false,
+        },
+        480: {
+          slidesPerView: 1, // For screens 480px and larger
+          spaceBetween: 0,
+          centeredSlides: false,
+        },
+        320: {
+          slidesPerView: 1, // For screens 320px and larger
+          spaceBetween: 0,
+          centeredSlides: false,
+        }
+      },
+    });
+
+  </script>
+</body>
+
+</html>
