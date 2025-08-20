@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Swiper Center Mode</title>
 
-  <!-- Swiper CSS -->
+
   <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
 
   <style>
@@ -26,9 +26,15 @@
       flex-direction: column;
       gap: 50px;
       font-size: 20px;
-      margin: 0px 20px;
     }
+.swiper-slide-prev{
+  margin-right: 100px;
+  width: 29% !important;
+}
 
+.swiper-slide-active{
+  margin: 0 100px 0 0;
+}
     .swiper-container {
       width: 100%;
     }
@@ -49,7 +55,7 @@
 
     .swiper-button-next,
     .swiper-rtl .swiper-button-prev {
-      right: 25%;
+      right: 27%;
       color: #37361c;
 
     }
@@ -57,7 +63,7 @@
     .swiper-button-prev,
     .swiper-rtl .swiper-button-next {
       color: #37361c;
-      left: 34%;
+      left: 29%;
     }
 
     .Charlie {
@@ -91,11 +97,15 @@
       margin: 0;
     }
 
-    @media (max-width: 767px) {
+    @media (max-width: 768px) {
 
+
+      .swiper-slide-active{
+  margin: 0 0px 0 0 !important;
+}
       .swiper-button-next,
       .swiper-button-prev {
-        top: 13%;
+        top: 23%;
         transform: translateY(-50%);
         font-size: 20px;
       }
@@ -122,16 +132,34 @@
       .swiper-slide-prev,
       .swiper-slide,
       .swiper-slide-active {
-        margin-right: 0px;
+        margin-right: 0px !important;
       }
 
       .swiper-slide-active img {
-        scale: 1;
+        scale: 1 !important;
       }
 
+.swiper-slide-prev{
+  width: 100% !important;
+}
+.swiper-slide-next{
+  width: 100% !important;
 
 
     }
+  }
+   @media (max-width: 600px) {
+
+
+
+      .swiper-button-next,
+      .swiper-button-prev {
+        top: 13%;
+        transform: translateY(-50%);
+        font-size: 20px;
+      }
+
+  }
   </style>
 </head>
 
@@ -348,19 +376,19 @@
         </div>
       </div>
 
-      <!-- Optional navigation buttons -->
+      
       <div class="swiper-button-next"></div>
       <div class="swiper-button-prev"></div>
     </div>
   </div>
 
-  <!-- Swiper JS -->
+
   <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
   <script>
     const swiper = new Swiper('.swiper-container', {
-      slidesPerView: 3, // Set this to 1 for all screen sizes
+      slidesPerView: 3, 
       centeredSlides: true,
-      spaceBetween: 100,
+      spaceBetween: 0,
       loop: true,
       navigation: {
         nextEl: '.swiper-button-next',
@@ -368,23 +396,20 @@
       },
       breakpoints: {
         1024: {
-          slidesPerView: 3, // For screens 1024px and larger
-          spaceBetween: 100,
+          slidesPerView: 3, 
+          spaceBetween: 0,
         },
         768: {
-          slidesPerView: 1, // For screens 768px and larger
+          slidesPerView: 1, 
           spaceBetween: 0,
-          centeredSlides: false,
         },
         480: {
-          slidesPerView: 1, // For screens 480px and larger
+          slidesPerView: 1, 
           spaceBetween: 0,
-          centeredSlides: false,
         },
         320: {
-          slidesPerView: 1, // For screens 320px and larger
+          slidesPerView: 1, 
           spaceBetween: 0,
-          centeredSlides: false,
         }
       },
     });
@@ -393,3 +418,6 @@
 </body>
 
 </html>
+
+
+
